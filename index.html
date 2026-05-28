@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="stylesheet" href="estilos/galeria.css">
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <link rel="stylesheet" href="estilos/servicios.css">
+    <link rel="stylesheet" href="estilos/movil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
+    <link rel="stylesheet" href="estilos/animate.css">
+    <link rel="stylesheet" href="estilos/carrousel2.css">
+</head>
+<body>
+
+    <header class="cabecera" id="inicio">
+        <div class="barra_superior">
+            <div class="redes_header">
+                <span>Us:</span>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="grupo_logo_menu">
+                <i class="fa-solid fa-bars" id="boton_menu"></i>
+                <figure class="logo_header">
+                    <img src="imagenes/logo.png">
+                </figure>
+            </div>
+            <div class="telefono_header">
+                <i class="fa-solid fa-phone"></i>
+                <span>1-800-1234-567</span>
+            </div>
+            <i class="fa-solid fa-ellipsis-vertical" id="boton_info"></i>
+            <div class="cuadro_info" id="cuadro_info">
+                <div class="redes_info">
+                    <span>Us:</span>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <div class="telefono_info">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>1-800-1234-567</span>
+                </div>
+            </div>
+        </div>
+        <nav class="menu_principal" id="menu_principal">
+            <a href="index.html" class="activo">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="servicios.html">SERVICES <i class="fa-solid fa-angle-down"></i></a>
+            <a href="galeria.html">GALLERY <i class="fa-solid fa-angle-down"></i></a>
+            <a href="formulario.html">CONTACTS</a>
+            <a href="#">PAGES <i class="fa-solid fa-angle-down"></i></a>
+        </nav>
+    </header>
+    <!--seccion hero-->
+    <section class="hero_principal">
+        <article class="hero_grande">
+            <div class="texto_hero">
+                <h1>Art Gallery</h1>
+                <div class="subtitulo_hero">
+                    <p>showcasing the best works</p>
+                    <h2>of modern art</h2>
+                </div>
+                <a href="#">learn more</a>
+            </div>
+        </article>
+    
+        <article class="hero_chico hero_eventos">
+            <h2>Events</h2>
+        </article>
+    
+        <article class="hero_chico hero_exhibiciones">
+            <h2>Exhibitions</h2>
+        </article>
+    </section>
+    <!--Seccion sobre nosotros-->
+    <section class="sobre_nosotros" id="sobre_nosotros">
+        <div class="contenedor_video wow animate__fadeInLeft"
+        data-wow-duration="1.5s">
+            <img src="imagenes/imagen_video.jpg">
+            <button class="boton_play" id="boton_modal">
+                <i class="fa-solid fa-play"></i>
+            </button>
+        </div>
+    
+        <article class="info_sobre_nosotros wow animate__fadeInRight"
+        data-wow-duration="1.5s">
+            <h2>About Us</h2>
+            <p>
+                Art Gallery is one of the country’s finest art museums welcoming
+                over half a million visitors each year.
+            </p>
+    
+            <div class="horarios">
+                <p><span>Weekdays:</span> <br>8:00-20:00</p>
+                <p><span>Weekends:</span> </br>9:00-18:00</p>
+            </div>
+    
+            <a href="#" class="boton_boletos">buy tickets</a>
+        </article>
+    </section>
+    
+    <section class="fondo_modal" id="modal">
+        <div class="contenido_modal">
+            <i class="fa-solid fa-xmark cerrar_modal" id="cerrar_modal"></i>
+    
+            <h2>Sección modal</h2>
+    
+            <video controls>
+                <source src="videos/video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+    <!--seccion de trabajos de artistas-->
+    <section class="trabajos_artistas" id="trabajos">
+        <div class="encabezado_trabajos">
+            <h2>Works of Artists</h2>
+            <a href="#">See All Works</a>
+        </div>
+    
+        <div class="galeria_trabajos">
+            <article class="trabajo trabajo_1 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".1s">
+                <figure>
+                    <img src="imagenes/grid_grande1.jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+    
+            <article class="trabajo trabajo_2 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".2s">
+                <figure>
+                    <img src="imagenes/grid_chico1(mujer).jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+    
+            <article class="trabajo trabajo_3 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".3s">
+                <figure>
+                    <img src="imagenes/grid_grande2(mariposa).jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+    
+            <article class="trabajo trabajo_4 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".4s">
+                <figure>
+                    <img src="imagenes/grid_chico3(de_espaldas).jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+    
+            <article class="trabajo trabajo_5 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".5s">
+                <figure>
+                    <img src="imagenes/grid_chico2(ventanas).jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+    
+            <article class="trabajo trabajo_6 wow animate__bounceInDown" data-wow-duration="1.5s" data-wow-delay=".6s">
+                <figure>
+                    <img src="imagenes/grid_chico4(colores).jpg">
+                    <div class="borde_trabajo">
+                        <p><i class="fa-regular fa-thumbs-up"></i> 346</p>
+                        <p><i class="fa-solid fa-eye"></i> 220</p>
+                    </div>
+                </figure>
+            </article>
+        </div>
+    </section>
+    <!--seccion precios y acordeon-->
+    <section class="seccion_precios_testimonios">
+        <article class="contenedor_precios">
+            <div class="encabezado_precios">
+                <h2>Our Prices</h2>
+    
+                <div class="menu_precios">
+                    <button class="boton_acordeon activo">PAINTINGS</button>
+                    <button class="boton_acordeon">GRAPHIC ARTS</button>
+                    <button class="boton_acordeon">SCULPTURES</button>
+                </div>
+            </div>
+    
+            <div class="contenido_acordeon mostrar">
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Canvas/Acrylic</h3>
+                        <span></span>
+                        <h4>$95</h4>
+                    </div>
+                    <p>Acrylic paintings are the most popular among our artists and gallery visitors.</p>
+                </div>
+    
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Canvas/Oil</h3>
+                        <span></span>
+                        <h4>$55</h4>
+                    </div>
+                    <p>Oil provides great possibilities and captivating color fusions.</p>
+                </div>
+    
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Canvas/Mixed Technique</h3>
+                        <span></span>
+                        <h4>$15</h4>
+                    </div>
+                    <p>Mixed media combines different painting and drawing materials.</p>
+                </div>
+            </div>
+    
+            <div class="contenido_acordeon">
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Logo Art</h3>
+                        <span></span>
+                        <h4>$70</h4>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+    
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Digital Poster</h3>
+                        <span></span>
+                        <h4>$45</h4>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+    
+            <div class="contenido_acordeon">
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Small Sculpture</h3>
+                        <span></span>
+                        <h4>$120</h4>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+    
+                <div class="item_precio">
+                    <div class="linea_precio">
+                        <h3>Decorative Piece</h3>
+                        <span></span>
+                        <h4>$180</h4>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </article>
+    
+        <article class="contenedor_testimonios">
+            <h2>Testimonials</h2>
+    
+            <div class="caja_testimonio">
+                <div class="texto_testimonio">
+                    <i class="fa-solid fa-quote-left"></i>
+                    <h3>Great atmosphere and lots of impressive paintings</h3>
+                    <p>
+                        My friend is an art connoisseur, so she brought me here and I’m amazed.
+                        I got to see so many different types of beautiful art in one place.
+                        Lorem ipsum dolor sit, amet consectetur adipisicing el.
+                    </p>
+                    <h4>ANNA BROWN <span>Programmer</span></h4>
+                </div>
+    
+                <div class="fotos_testimonio">
+                    <figure>
+                        <img src="imagenes/persona1.jpg">
+                    </figure>
+                    <figure>
+                        <img src="imagenes/persona2.jpg">
+                    </figure>
+                    <figure>
+                        <img src="imagenes/persona3.jpg">
+                    </figure>
+                </div>
+            </div>
+        </article>
+    </section>
+    <!--seccion del carousel-->
+    <section class="seccion_blog">
+        <div class="encabezado_blog">
+            <h2>Our Blog</h2>
+        </div>
+    
+        <div id="carousel" class="carousel_blog">
+            <div id="slide-container">
+    
+                <article class="slide tarjeta_blog" data-slideindex="0">
+                    <figure>
+                        <img src="imagenes/carousel1.jpg">
+                    </figure>
+                    <div class="info_blog">
+                        <h3>10 Facts From the Life of the Most Expensive Artist of Our Time</h3>
+                        <div class="datos_blog">
+                            <p><i class="fa-regular fa-clock"></i> January 22, 2024</p>
+                            <p><i class="fa-regular fa-thumbs-up"></i> 40</p>
+                        </div>
+                    </div>
+                </article>
+    
+                <article class="slide tarjeta_blog" data-slideindex="1">
+                    <figure>
+                        <img src="imagenes/carousel2.jpg">
+                    </figure>
+                    <div class="info_blog">
+                        <h3>10 Steps: How to Create a Successful Business From Your Art</h3>
+                        <div class="datos_blog">
+                            <p><i class="fa-regular fa-clock"></i> October 12, 2024</p>
+                            <p><i class="fa-regular fa-thumbs-up"></i> 78</p>
+                        </div>
+                    </div>
+                </article>
+    
+                <article class="slide tarjeta_blog" data-slideindex="2">
+                    <figure>
+                        <img src="imagenes/carousel3.jpg">
+                    </figure>
+                    <div class="info_blog">
+                        <h3>Google Launched Virtual Tours of 50 Museums</h3>
+                        <div class="datos_blog">
+                            <p><i class="fa-regular fa-clock"></i> October 26, 2024</p>
+                            <p><i class="fa-regular fa-thumbs-up"></i> 15</p>
+                        </div>
+                    </div>
+                </article>
+    
+                <article class="slide tarjeta_blog" data-slideindex="3">
+                    <figure>
+                        <img src="imagenes/grid_chico4(colores).jpg">
+                    </figure>
+                    <div class="info_blog">
+                        <h3>New Art Styles Are Changing Modern Galleries</h3>
+                        <div class="datos_blog">
+                            <p><i class="fa-regular fa-clock"></i> November 10, 2024</p>
+                            <p><i class="fa-regular fa-thumbs-up"></i> 31</p>
+                        </div>
+                    </div>
+                </article>
+    
+                <article class="slide tarjeta_blog" data-slideindex="4">
+                    <figure>
+                        <img src="imagenes/grid_chico2(ventanas).jpg">
+                    </figure>
+                    <div class="info_blog">
+                        <h3>Simple Tips to Enjoy Your First Gallery Visit</h3>
+                        <div class="datos_blog">
+                            <p><i class="fa-regular fa-clock"></i> December 5, 2024</p>
+                            <p><i class="fa-regular fa-thumbs-up"></i> 52</p>
+                        </div>
+                    </div>
+                </article>
+    
+            </div>
+    
+            <div class="slide-indicators">
+                <button class="slide-indicator active"></button>
+                <button class="slide-indicator"></button>
+                <button class="slide-indicator"></button>
+                <button class="slide-indicator"></button>
+                <button class="slide-indicator"></button>
+            </div>
+    
+            <div class="slide-buttons">
+                <button class="arrow" id="back-button">‹</button>
+                <button class="arrow" id="forward-button">›</button>
+            </div>
+        </div>
+    </section>
+     <a href="#inicio" class="boton_subir">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+    <!--footer-->
+    <footer class="pie_pagina">
+        <div class="contenido_footer">
+            <section class="info_footer">
+                <article>
+                    <h3>CONTACT US</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> 6036 Richmond hwy., Alexandria, VA, 2230</p>
+                    <p><i class="fa-solid fa-phone"></i> +1 (409) 987-5874</p>
+                    <p><i class="fa-regular fa-envelope"></i> info@demolink.org</p>
+                </article>
+    
+                <article>
+                    <h3>OPENING HOURS</h3>
+                    <p><span>Weekdays:</span> 8:00-20:00</p>
+                    <p><span>Weekends:</span> 9:00-18:00</p>
+                </article>
+    
+                <article>
+                    <h3>NAVIGATION</h3>
+                    <div class="links_footer">
+                        <a href="#inicio">Home</a>
+                        <a href="#trabajos">Gallery</a>
+                        <a href="#">Contacts</a>
+                        <a href="#sobre_nosotros">About Us</a>
+                        <a href="#">Services</a>
+                        <a href="#">Pages</a>
+                    </div>
+                </article>
+    
+                <div class="abajo_footer">
+                    <p>Follow Us:</p>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <p>ArtGallery © 2026. Privacy Policy</p>
+                </div>
+            </section>
+    
+            <figure class="imagen_footer">
+                <img src="imagenes/fondo.jpg">
+            </figure>
+        </div>
+    </footer>
+    
+   
+
+    <!--links de scrips-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/funciones.js"></script>
+    <script src="js/carrousel.js"></script>
+
+    
+    
+</body>
+</html>

@@ -1,0 +1,117 @@
+.paralax {
+    width: 100%;
+    height: 300px;
+    background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url("../imagenes/parallax.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido_paralax {
+    text-align: center;
+    color: white;
+}
+
+.contenido_paralax h1 {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.ruta_paralax {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.ruta_paralax a,
+.ruta_paralax p,
+.ruta_paralax span {
+    color: white;
+    font-size: 16px;
+}
+
+.ruta_paralax a:first-child {
+    color: var(--color_dorado);
+}
+/*galeria*/
+.galeria_grid {
+    max-width: 1000px;
+    margin: 60px auto;
+}
+
+.menu_galeria {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.menu_galeria a {
+    color: black;
+    font-weight: 700;
+    padding-bottom: 5px;
+}
+
+.menu_galeria a:hover {
+    color: var(--color_dorado);
+    border-bottom: 2px solid var(--color_dorado);
+}
+
+.contenedor_galeria_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.foto_grid figure {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+
+.foto_grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.capa_grid {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(20, 25, 25, .55);
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    padding: 25px;
+    transition: .4s;
+}
+
+.capa_grid div {
+    width: 100%;
+    height: 100%;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.capa_grid p {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.foto_grid:hover img {
+    transform: scale(1.08);
+}
+
+.foto_grid:hover .capa_grid {
+    opacity: 1;
+}
